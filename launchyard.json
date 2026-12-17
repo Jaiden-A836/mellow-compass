@@ -1,0 +1,84 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Mellow Compass",
+    "slug": "mellow-compass",
+    "genre": "workflow",
+    "seed": 74357029,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "inventory_log",
+        "name": "Inventory Log",
+        "desc": "Local item quantity and location catalog"
+      },
+      "query": {
+        "slot": "query",
+        "id": "priority_sort",
+        "name": "Priority Sorter",
+        "desc": "Rank entries by urgency or count"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "json_store",
+        "name": "JSON Lines Store",
+        "desc": "Human-readable local file with one JSON object per line",
+        "extra": {
+          "file": "items.jsonl"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "sharp",
+        "name": "Sharp Panels",
+        "desc": "Square panels and strong type",
+        "extra": {
+          "font": "\"Helvetica Neue\", Arial, sans-serif",
+          "pad": "12px",
+          "radius": "2px",
+          "weight": "700"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "slate_clean",
+        "name": "Slate Clean",
+        "desc": "Sky blue on slate",
+        "extra": {
+          "accent": "#38BDF8",
+          "bg": "#0F172A",
+          "danger": "#FB7185",
+          "text": "#E2E8F0"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -4,
+      "list_limit": 22,
+      "tag_max": 13,
+      "title_max": 115,
+      "tone_shift": 0
+    },
+    "description": "Mellow Compass is a workflow helper built in Rust that keeps a list of Inventory Log in a JSON Lines Store file and finds them with Priority Sorter. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "c34e3b59115d3792ef27c2d9124c839f1a6ff4abc83b1cc9ddcbe69109d9a8b6",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    ".gitignore",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
